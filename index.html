@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZAN TOPUP - Game Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo"><span>Z</span><b>AN</b></div>
+    <div class="search"><input id="search" placeholder="Cari game..."><span>⌕</span></div>
+    <button class="menu" aria-label="Menu">☰</button>
+  </header>
+
+  <section class="hero">
+    <div>
+      <small>TOP UP GAME CEPAT & AMAN</small>
+      <h1>Top Up Game<br><strong>Dalam Hitungan Detik</strong></h1>
+      <p>Pilih game favoritmu dan isi saldo dengan mudah.</p>
+      <a href="#games" class="btn">Mulai Top Up</a>
+    </div>
+    <div class="hero-art">🎮</div>
+  </section>
+
+  <nav class="tabs">
+    <button class="active" data-filter="all">🔥 Populer</button>
+    <button data-filter="mobile">Mobile Games</button>
+    <button data-filter="pc">PC Games</button>
+  </nav>
+
+  <main id="games" class="container">
+    <h2>GAME POPULER</h2>
+    <div class="grid" id="gameGrid"></div>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <button class="close" id="close">×</button>
+      <h2 id="gameTitle">Top Up</h2>
+      <label>User ID</label>
+      <input id="userId" placeholder="Masukkan User ID">
+      <label>Nominal</label>
+      <select id="nominal">
+        <option value="10000">Rp10.000</option>
+        <option value="20000">Rp20.000</option>
+        <option value="50000">Rp50.000</option>
+        <option value="100000">Rp100.000</option>
+      </select>
+      <label>Metode pembayaran</label>
+      <select id="payment">
+        <option>QRIS</option>
+        <option>DANA</option>
+        <option>OVO</option>
+        <option>GoPay</option>
+      </select>
+      <button class="pay" id="order">Lanjutkan Pesanan</button>
+      <p class="note">Demo: pembayaran belum terhubung ke gateway.</p>
+    </div>
+  </div>
+
+  <footer>© 2026 ZAN TOPUP • Game Store</footer>
+  <script src="script.js"></script>
+</body>
+</html>
